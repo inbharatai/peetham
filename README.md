@@ -17,7 +17,7 @@ A consultation-led catalogue for Peetham: sacred home temple design shaped by sa
 
 ## Contact the studio
 
-- **WhatsApp / Call:** [+91 98180 35027](https://wa.me/919818035027)
+- **WhatsApp / Call:** [+91 9560849000](https://wa.me/919560849000)
 - **Email:** [peethamindia@gmail.com](mailto:peethamindia@gmail.com)
 
 The consultation form composes the visitor's brief locally in their browser and opens it in their own WhatsApp, addressed to the studio. The website's host never receives form contents.
